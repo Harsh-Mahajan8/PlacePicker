@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+.img{
+  @apply rounded opacity-90 w-90 h-60 cursor-pointer 
+}
+
+h2{
+  @apply  font-semibold text-xl pb-3
+}
+
+.border{
+  @apply border-2 m-6 text-center p-4 border-cyan-950 rounded
+}
+p{
+  @apply text-slate-200 text-[.9rem]
+}
+
+h3{
+  @apply bg-amber-300 rounded absolute bottom-0.5 font-sans
+}
